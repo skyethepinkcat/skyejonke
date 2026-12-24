@@ -16,6 +16,13 @@ body {
 p {
 	align-celf: center;
 }
+h1 > img {
+	max-height: 50pt
+}
+.konata {
+	max-height: 60pt;
+
+}
 .anime > img {
 	max-width: 20vw;
 	height: 200px;
