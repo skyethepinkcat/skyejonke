@@ -4,6 +4,10 @@ body {
 	text-align: center;
 	font-family: "Comic Sans MS", sans-serif;
 	font-size: 14pt;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	height: 100vh;
 }
 
 .container {
